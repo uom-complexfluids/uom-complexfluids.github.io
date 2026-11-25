@@ -50,6 +50,7 @@ Please email [Mihnea Cazacu](mailto:mihnea.cazacu@postgrad.manchester.ac.uk) wit
     <td><img alt="British Society of Rheology" src="/images/bsrlogo.jpg" class="r" width="100%"></td>
     <td><img alt="University of Manchester" src="/images/uomlogo.png" class="r" width="100%"></td>    
     <td><img alt="Institute of Physics" src="/images/conference/ioplogo.jpg" class="r" width="100%"></td>    
+    <td><img alt="Waters" src="/images/conference/WAT_logo_Black.png" class="r" width="100%"></td>  
   </tr>
 </table>
 
