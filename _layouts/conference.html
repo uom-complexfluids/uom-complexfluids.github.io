@@ -163,20 +163,33 @@ layout: default
   }
 
   /* Sponsors / flyers / iframes */
-  .conference-content table.sponsors,
+  .conference-content .sponsors {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 24px;
+    align-items: center;
+    margin: 18px auto;
+  }
+  .conference-content .sponsors img {
+    display: block;
+    width: 100%;
+    max-width: 180px;
+    height: 80px;
+    object-fit: contain;
+    margin: 0 auto;
+    border-radius: 0;
+  }
   .conference-content table.flyers {
     width: 100%;
     max-width: 800px;
     margin: 18px auto;
     border-collapse: collapse;
   }
-  .conference-content table.sponsors td,
   .conference-content table.flyers td {
     text-align: center;
     padding: 12px;
     vertical-align: middle;
   }
-  .conference-content table.sponsors img,
   .conference-content table.flyers img {
     max-width: 100%;
     height: auto;
@@ -208,10 +221,12 @@ layout: default
     .conference-banner .banner-bottom { font-size: 1.1em; padding: 0 12px 10px 0; }
     .conference-banner { min-height: 200px; }
     table.conference-navigation td { font-size: 1.05em; }
+    .conference-content .sponsors { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   }
 
   @media only screen and (max-width: 480px) {
     .conference-banner .banner-top { font-size: 2em; }
+    .conference-content .sponsors { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     table.conference-navigation tr {
       display: flex;
       flex-wrap: wrap;

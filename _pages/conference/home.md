@@ -45,14 +45,12 @@ Prizes will be awarded to the best student presentation and poster.
 
 Please email [Mihnea Cazacu](mailto:mihnea.cazacu@postgrad.manchester.ac.uk) with any queries.
 
-<table class="sponsors">
-  <tr>
-    <td><img alt="British Society of Rheology" src="/images/bsrlogo.jpg" class="r" width="100%"></td>
-    <td><img alt="University of Manchester" src="/images/uomlogo.png" class="r" width="100%"></td>    
-    <td><img alt="Institute of Physics" src="/images/conference/ioplogo.jpg" class="r" width="100%"></td>    
-    <td><img alt="Waters" src="/images/conference/WAT_logo_Black.png" class="r" width="80%"></td>  
-    <td><img alt="Waters" src="/images/conference/NETZSCH_logo.png" class="r" width="40%"></td>  
-  </tr>
-</table>
+<div class="sponsors" markdown="0">
+  <img alt="British Society of Rheology" src="/images/bsrlogo.jpg">
+  <img alt="University of Manchester" src="/images/uomlogo.png">
+  <img alt="Institute of Physics" src="/images/conference/ioplogo.jpg">
+  <img alt="Waters" src="/images/conference/WAT_logo_Black.png">
+  <img alt="NETZSCH" src="/images/conference/NETZSCH_logo.png">
+</div>
 
 
