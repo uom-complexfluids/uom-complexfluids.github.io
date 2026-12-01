@@ -13,7 +13,7 @@ permalink: /conference/program/
 
 ## Conference Program
 
-The conference will take place between the 14th of December 12:00 and the 16th of December 12:30.
+The conference will take place between the 14th of December 12:00 and the 16th of December 12:30. The preliminary program can be found below.
 
 [Open or download the full programme (PDF)]({{ site.url }}{{ site.baseurl }}/images/conference/Schedule_BSR_final.pdf).
 
