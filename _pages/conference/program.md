@@ -15,4 +15,12 @@ permalink: /conference/program/
 
 The conference will take place between the 14th of December 12:00 and the 16th of December 12:30.
 
-Full program TBD
+[Open or download the full programme (PDF)]({{ site.url }}{{ site.baseurl }}/images/conference/Schedule_BSR_final.pdf).
+
+<iframe
+  src="{{ site.url }}{{ site.baseurl }}/images/conference/Schedule_BSR_final.pdf#view=FitH"
+  title="BSR Midwinter Meeting 2026 programme"
+  width="100%"
+  height="900"
+  style="border: none;">
+</iframe>
